@@ -1,0 +1,15 @@
+# VisionGuard AI — YOLO Dataset Configuration
+# Place training images in dataset/images/train/
+# Place validation images in dataset/images/val/
+# Place corresponding YOLO-format labels in dataset/labels/train/ and dataset/labels/val/
+
+path: .                          # root directory (relative to where you run train.py)
+train: dataset/images/train      # training images
+val: dataset/images/val          # validation images
+
+# Number of classes
+nc: 1
+
+# Class names — must match COCO class 0 for people detection
+names:
+  0: person

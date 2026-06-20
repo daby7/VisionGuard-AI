@@ -1,0 +1,76 @@
+# ── Virtual environments ───────────────────────────────────────────────────
+venv/
+.venv/
+env/
+venvvenv/
+
+# ── Python cache ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Model weights (large binary files) ────────────────────────────────────
+*.pt
+*.pth
+*.onnx
+*.engine
+# Keep the placeholder so the folder exists on GitHub
+!models/.gitkeep
+
+# ── Video and media files ──────────────────────────────────────────────────
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.wmv
+*.flv
+# Keep placeholders
+!*/.gitkeep
+
+# ── Output / input data ────────────────────────────────────────────────────
+output_videos/
+input_videos/
+runs/
+
+# ── Environment / secrets ──────────────────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ── Streamlit ──────────────────────────────────────────────────────────────
+.streamlit/
+
+# ── Jupyter / notebooks ────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Logs ──────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS files ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE files ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Ruff / linting cache ──────────────────────────────────────────────────
+.ruff_cache/
+
+# ── Dataset images / labels (not committed — add your own) ────────────────
+dataset/images/train/*.jpg
+dataset/images/train/*.jpeg
+dataset/images/train/*.png
+dataset/images/val/*.jpg
+dataset/images/val/*.jpeg
+dataset/images/val/*.png
+dataset/labels/train/*.txt
+dataset/labels/val/*.txt

@@ -1,0 +1,8 @@
+ultralytics
+opencv-python
+streamlit
+gradio
+pandas
+numpy
+imageio-ffmpeg
+lap
